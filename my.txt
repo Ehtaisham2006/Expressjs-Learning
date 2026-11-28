@@ -1,0 +1,5 @@
+muhammadehtaishamali_db_user
+
+sQd2GvwCNHUI9DHi
+
+mongodb+srv://<db_username>:sQd2GvwCNHUI9DHi@cluster0.dalggws.mongodb.net/
